@@ -1,0 +1,6 @@
+date,exercise,muscle_group,set_number,reps,weight_lbs,duration_min,distance_miles,notes
+2026-12-16,Bench Press,chest,1,8,155,,,this row is fine
+12/17/2026,Squat,legs,1,5,185,,,date in the wrong format
+2026-12-17,,legs,2,5,185,,,missing exercise name
+2026-12-17,Squat,legs,3,five,185,,,reps written as a word
+2026-12-18,Bench Press,chest,1,,155,,,no reps and no duration

@@ -1,0 +1,7 @@
+# Keep Unix (LF) line endings in the repo and in your working copy.
+# This code runs on Linux (EC2, Lambda); a Windows CRLF in a .sh file breaks bash.
+* text=auto eol=lf
+
+# Binary files: never touch them
+*.png binary
+*.zip binary
