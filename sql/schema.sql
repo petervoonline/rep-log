@@ -27,9 +27,9 @@ CREATE TABLE IF NOT EXISTS workout_sets (
     distance_miles NUMERIC(5,2) CHECK (distance_miles >= 0),
     notes          TEXT,
 
-    -- Same file + date + exercise + set number = the same set.
     CONSTRAINT reps_or_duration CHECK (reps IS NOT NULL OR duration_min IS NOT NULL),
     
+    -- Same file + date + exercise + set number = the same set.
     -- Lets db.py use ON CONFLICT so re-processing a file adds no duplicates.
     CONSTRAINT one_row_per_set UNIQUE (upload_id, workout_date, exercise_id, set_number)
 );
