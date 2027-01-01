@@ -4,7 +4,7 @@
     {
       "Sid": "UploadCVSFiles",
       "Effect": "Allow",
-      "Action": "s3:put_object",
+      "Action": "s3:PutObject",
       "Resource": "arn:aws:s3:::YOUR-BUCKET-NAME/uploads/*"
     }, 
     {
