@@ -2,15 +2,15 @@
   "Version": "2012-10-17",
   "Statement": [
     {
-      "Sid": "UploadCVSFiles",
+      "Sid": "UploadCsvFiles",
       "Effect": "Allow",
       "Action": "s3:PutObject",
       "Resource": "arn:aws:s3:::YOUR-BUCKET-NAME/uploads/*"
     }, 
     {
-      "Sid": "ReadAndCreateUploadStatus",
+      "Sid": "CreateAndListUploadStatus",
       "Effect": "Allow",
-      "Action":  ["dynamodb:PutItem", "dynamodb:Scan", "dynamodb:GetItem"],
+      "Action":  ["dynamodb:PutItem", "dynamodb:Scan"],
       "Resource": "arn:aws:dynamodb:*:*:table/replog-uploads"
     },
     {

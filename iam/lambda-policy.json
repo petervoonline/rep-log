@@ -10,7 +10,7 @@
     {
       "Sid": "WriteUploadStatus",
       "Effect": "Allow",
-      "Action": ["dynamodb:UpdateItem", "dynamodb:PutItem"],
+      "Action": "dynamodb:UpdateItem",
       "Resource": "arn:aws:dynamodb:*:*:table/replog-uploads"
     }
   ]
